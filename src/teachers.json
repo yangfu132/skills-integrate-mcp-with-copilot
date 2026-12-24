@@ -1,0 +1,9 @@
+{
+  "teachers": {
+    "teacher": {
+      "salt": "f7a2c81d4e6b9035",
+      "iterations": 120000,
+      "password_hash": "8631844919c13cb27c0fec13dfc962ba0258aceb1466544e7787e6aead164cd6"
+    }
+  }
+}
